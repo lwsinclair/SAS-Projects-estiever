@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_jobs_corr",
+  "source_file": "mis581projectdata.sas",
+  "source_blob_sha": "",
+  "source_commit": "eef8bd2",
+  "tier": "real_data",
+  "notes": "MIS 581 capstone PROC CORR analysis across all six job-category datasets (jobs, supervisor, principal, manager, director, chiefs); original imported six CSVs from hardcoded SAS Studio paths; replaced with inline DATALINES for each subset; all six PROC CORR blocks run verbatim"
+}

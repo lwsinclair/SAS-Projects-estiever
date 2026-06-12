@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-06-12T02:41:00Z",
+  "_captured_run_id": "r_019eb9b5dc3079839f4c88db939c4d25",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA jobs",
+    "NOTE: Wrote jobs (10 rows, 5 columns).",
+    "NOTE: DATA supervisor",
+    "NOTE: Wrote supervisor (4 rows, 5 columns).",
+    "NOTE: DATA chiefs"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

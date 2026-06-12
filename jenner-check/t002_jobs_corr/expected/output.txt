@@ -1,0 +1,36 @@
+   Pearson Correlation Coefficients, N = 10
+            Apps_Rec
+--------  --------
+Female     0.95096
+Male             .
+Unknown_Gender         .
+   Pearson Correlation Coefficients, N = 4
+            Apps_Rec
+--------  --------
+Female     0.99169
+Male             .
+Unknown_Gender         .
+   Pearson Correlation Coefficients, N = 3
+            Apps_Rec
+--------  --------
+Female     0.99419
+Male             .
+Unknown_Gender         .
+   Pearson Correlation Coefficients, N = 3
+            Apps_Rec
+--------  --------
+Female     0.99050
+Male             .
+Unknown_Gender         .
+   Pearson Correlation Coefficients, N = 3
+            Apps_Rec
+--------  --------
+Female     0.97073
+Male             .
+Unknown_Gender         .
+   Pearson Correlation Coefficients, N = 3
+            Apps_Rec
+--------  --------
+Female    -0.94491
+Male             .
+Unknown_Gender         .

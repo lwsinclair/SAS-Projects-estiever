@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_jobs_means",
+  "source_file": "mis581projectdata.sas",
+  "source_blob_sha": "",
+  "source_commit": "eef8bd2",
+  "tier": "real_data",
+  "notes": "MIS 581 capstone analysis of LA municipal job applicants; original used PROC IMPORT from hardcoded SAS Studio path /home/u37600938/...; replaced with inline DATALINES (10 rows, same column schema: Apps_Rec Female Male Unknown_Gender); exercises PROC MEANS block verbatim"
+}
